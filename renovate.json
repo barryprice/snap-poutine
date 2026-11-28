@@ -1,26 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigests"
-  ],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "managerFilePatterns": ["snap/snapcraft.yaml"],
-      "matchStrings": [
-        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+poutine_version=\"(?<currentValue>[^\"]+)\""
-      ],
-      "versioningTemplate": "semver"
-    }
+    "github>barryprice/renovate-config:snaps"
   ],
   "packageRules": [
     {
-      "matchManagers": ["github-actions"],
-      "pinDigests": true
-    },
-    {
-      "matchDepNames": ["boostsecurityio/poutine"],
+      "matchDepNames": [
+        "boostsecurityio/poutine"
+      ],
       "allowedVersions": "/^v\\d+\\.\\d+\\.\\d+$/"
     }
   ]
