@@ -56,7 +56,7 @@ parts:
       # Pinned upstream release tag. Renovate bumps this line automatically
       # when boostsecurityio/poutine publishes a new release (see renovate.json).
       # renovate: datasource=github-releases depName=boostsecurityio/poutine
-      poutine_version="v1.1.6"
+      poutine_version="v1.1.7"
       # Ensure the pinned tag exists locally (shallow clones may omit it),
       # then build exactly that release.
       git fetch --tags --force origin
